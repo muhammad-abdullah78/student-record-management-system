@@ -1,0 +1,4 @@
+139,Ahmad Fareed,BSAI,3.5
+264,Muhammad Abdullah,BSAI,3.5
+134,ahmad nadeem,BSAI,3,5
+187,Muhammad Bilal,BSAI,3.5
